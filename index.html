@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Pi Lab | ห้องทดลองเทคโนโลยี</title>
+
+    <!-- เชื่อมต่อไฟล์ CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- เชื่อมต่อไฟล์ JavaScript -->
+    <script src="script.js" defer></script>
+
+</head>
+
+<body>
+
+    <!-- ส่วนหัวเว็บไซต์ -->
+    <header>
+        <h1>Pi Lab</h1>
+
+        <nav>
+            <a href="#home">หน้าแรก</a>
+            <a href="#about">เกี่ยวกับ</a>
+            <a href="#topics">ความรู้</a>
+        </nav>
+
+        <button id="themeButton">เปลี่ยนธีม</button>
+    </header>
+
+    <!-- ส่วนเนื้อหาหลัก -->
+    <main>
+
+        <section id="home" class="hero">
+            <h2>ยินดีต้อนรับสู่ Pi Lab</h2>
+            <p>พื้นที่เรียนรู้เทคโนโลยีและการเขียนโปรแกรม</p>
+            <p>เรียนรู้ ทดลอง และสร้างสรรค์สิ่งใหม่ ๆ</p>
+        </section>
+
+        <section id="about" class="content">
+            <h2>เกี่ยวกับเว็บไซต์</h2>
+            <p>
+                Pi Lab เป็นเว็บไซต์สำหรับรวบรวมความรู้
+                เกี่ยวกับคอมพิวเตอร์ การเขียนโปรแกรม
+                และเทคโนโลยี IoT
+            </p>
+        </section>
+
+        <section id="topics" class="content">
+            <h2>หมวดหมู่ความรู้</h2>
+
+            <div class="cards">
+
+                <article class="card">
+                    <h3>Hardware</h3>
+                    <p>เรียนรู้เกี่ยวกับอุปกรณ์คอมพิวเตอร์</p>
+                    <button class="detailButton"
+                        data-info="Hardware คือส่วนประกอบทางกายภาพของคอมพิวเตอร์">
+                        อ่านเพิ่มเติม
+                    </button>
+                </article>
+
+                <article class="card">
+                    <h3>Coding</h3>
+                    <p>เรียนรู้การเขียนโปรแกรมและพัฒนาเว็บไซต์</p>
+                    <button class="detailButton"
+                        data-info="Coding คือการเขียนคำสั่งให้คอมพิวเตอร์ทำงาน">
+                        อ่านเพิ่มเติม
+                    </button>
+                </article>
+
+                <article class="card">
+                    <h3>IoT</h3>
+                    <p>เรียนรู้เทคโนโลยี Internet of Things</p>
+                    <button class="detailButton"
+                        data-info="IoT คือการเชื่อมต่ออุปกรณ์ต่าง ๆ เข้ากับเครือข่าย">
+                        อ่านเพิ่มเติม
+                    </button>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="content">
+            <h2>วันและเวลาปัจจุบัน</h2>
+            <p id="clock">กำลังโหลดเวลา...</p>
+        </section>
+
+    </main>
+
+    <!-- ส่วนท้ายเว็บไซต์ -->
+    <footer>
+        <p>Copyright © 2026 Pi Lab</p>
+        <p>Created for Raspberry Pi 5</p>
+    </footer>
+
+</body>
+</html>
